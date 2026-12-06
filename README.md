@@ -22,7 +22,7 @@ This repo is a living record of what I've built and have running in my homelab. 
 
 ### 🎬 [Jellyfin Media Server](./jellyfin/README.md)
 
-![Running](https://img.shields.io/badge/-Running-2ea44f?style=flat-square)
+![Active](https://img.shields.io/badge/-Active-2ea44f?style=flat-square)
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Twingate](https://img.shields.io/badge/Twingate-000000?style=flat-square)
