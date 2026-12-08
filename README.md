@@ -20,7 +20,7 @@ This repo is a living record of what I've built and have running in my homelab. 
 
 ## 🧩 Projects
 
-### 🎬 [Jellyfin Media Server](./tree/main/jellyfin)
+### 🎬 [Jellyfin Media Server](https://github.com/Jeremiah-Bogard/Homelab/tree/main/jellyfin)
 
 ![Active](https://img.shields.io/badge/-Active-2ea44f?style=flat-square)
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
