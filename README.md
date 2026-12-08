@@ -25,9 +25,10 @@ This repo is a living record of what I've built and have running in my homelab. 
 ![Active](https://img.shields.io/badge/-Active-2ea44f?style=flat-square)
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Twingate](https://img.shields.io/badge/Twingate-000000?style=flat-square)
 
-A self-hosted media server for family and friends, with secure remote access through Twingate and a Python script that automates user onboarding.
+A self-hosted media server for family and friends, with secure remote access through Twingate on a Raspberry Pi 5.
 
 ### 📹 [Frigate NVR & Doorbell](#) <!--(./frigate-nvr/README.md)-->
 
